@@ -57,6 +57,7 @@ Fraud Report Generator
 Interactive Dashboard
 
 🧠 Core Features
+
 1️⃣ Synthetic Financial Ecosystem
 300–500+ simulated customers
 Multi-account transaction flows
@@ -65,6 +66,7 @@ Branch, profession, and channel attributes
 Time-distributed transaction modeling
 
 Creates a realistic AML testing sandbox.
+
 
 2️⃣ Graph-Based Transaction Engine
 Built using NetworkX MultiDiGraph
@@ -77,6 +79,7 @@ Network centrality analysis
 Circular fund flow detection
 Community discovery
 Fund routing analysis
+
 3️⃣ Rule-Based Fraud Detection
 
 Detects:
@@ -92,6 +95,7 @@ LOW
 MEDIUM
 HIGH
 CRITICAL
+
 4️⃣ Machine Learning Risk Engine
 
 Uses:
