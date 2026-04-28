@@ -205,20 +205,27 @@ Fraud network visualization
 Temporal fraud trends
 Device collusion mapping
 Account-level drill-down explorer
+
 ▶️ Installation & Execution
+
 1️⃣ Install Dependencies
 pip install pandas numpy networkx scikit-learn matplotlib plotly streamlit
+
 2️⃣ Run Base Pipeline
 python run_pipeline.py
+
 3️⃣ Run Advanced Pipeline
 python advanced_pipeline.py
+
 4️⃣ Launch Dashboard
 streamlit run advanced_dashboard.py
+
 📁 Output Artifacts
 fraud_report.json
 Risk scoring dataset
 Graph visualizations
 Advanced analytics output files
+
 🌍 Real-World Applications
 
 FuFlow can be adapted for:
@@ -229,7 +236,9 @@ FinTech risk scoring engines
 Suspicious Transaction Report (STR) preparation
 Cybercrime fund tracing
 Collusion detection networks
+
 🧩 Tech Stack
+
 Python
 Pandas
 NumPy
@@ -240,7 +249,9 @@ Streamlit
 Graph Analytics
 Anomaly Detection
 Clustering Algorithms
+
 🌟 What Makes FuFlow Advanced?
+
 Multi-layer graph intelligence
 Behavioral identity modeling
 Temporal fraud evolution tracking
@@ -251,13 +262,17 @@ Interactive analytics dashboard
 This is not just a fraud detector —
 it is a Financial Intelligence Simulation Framework.
 
+
 🔮 Future Enhancements
+
 Graph Neural Networks (GNN)
 Real-time streaming ingestion (Kafka)
 SHAP explainability
 Neo4j graph database integration
 REST API deployment
 Cloud-native deployment
+
+
 ⚠️ Important Note
 
 This project is developed strictly for educational and research purposes only.
